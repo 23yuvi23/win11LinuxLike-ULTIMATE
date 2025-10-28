@@ -1,0 +1,5 @@
+put this in these folder 
+Mods -         C:\ProgramData\Windhawk\Engine\Mods
+ModsSource -   C:\ProgramData\Windhawk\ModsSource
+
+after this install the below registry
